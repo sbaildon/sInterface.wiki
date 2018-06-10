@@ -7,7 +7,7 @@ There's also no need to spend any time finding your mains AddOn profile when cre
 ## Enable User Configuration
 
 1. Locate your `sInterface` install inside `Interface/AddOns/`
-1. Open the `user.config` directory
+1. Open the `config.user` directory
 1. Remove the leading prefix from `_config.user.lua`
 1. If you were in game, you'll need to restart just this one time
 
@@ -33,3 +33,7 @@ U_C["auras"] = {
         max_per_row = 12
 }
 ```
+
+## Apply your configuration
+
+`/rl` or `/reload` in game to reloadyour UI
