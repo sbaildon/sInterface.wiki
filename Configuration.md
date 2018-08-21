@@ -36,4 +36,4 @@ U_C["auras"] = {
 
 ## Apply your configuration
 
-`/rl` or `/reload` in game to reloadyour UI
+`/rl` or `/reload` in game to reload your UI
